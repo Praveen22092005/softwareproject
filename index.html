@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CypherVault - Secure File Encryption</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <style>
+      body {
+        font-family: 'Share Tech Mono', monospace;
+        background-color: #000;
+        overflow-x: hidden; /* Prevent horizontal scrollbars from animation artifacts */
+      }
+      .font-tech {
+        font-family: 'Share Tech Mono', monospace;
+      }
+      #root {
+        position: relative;
+        z-index: 1;
+      }
+       /* Custom scrollbar for a more thematic feel */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #000;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #4AF626;
+        border-radius: 4px;
+        border: 1px solid #000;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #38C41A;
+      }
+
+      /* Meteor Shower Animation */
+      .meteors {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        pointer-events: none;
+      }
+      .meteor {
+        position: absolute;
+        width: 300px; /* <-- FIX: Added width to make meteors visible */
+        height: 2px;
+        background: linear-gradient(-45deg, #4AF626, rgba(0, 0, 0, 0));
+        border-radius: 999px;
+        filter: drop-shadow(0 0 6px #4AF626);
+        animation: meteor-fall 3s linear infinite;
+      }
+      @keyframes meteor-fall {
+        0% {
+          transform: rotate(215deg) translateX(0);
+          opacity: 1;
+        }
+        70% {
+          opacity: 1;
+        }
+        100% {
+          transform: rotate(215deg) translateX(-800px);
+          opacity: 0;
+        }
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "vite": "https://aistudiocdn.com/vite@^7.2.2",
+    "@vitejs/plugin-react": "https://aistudiocdn.com/@vitejs/plugin-react@^5.1.0",
+    "@testing-library/jest-dom": "https://aistudiocdn.com/@testing-library/jest-dom@^6.9.1",
+    "vitest/": "https://aistudiocdn.com/vitest@^4.0.8/",
+    "vitest": "https://aistudiocdn.com/vitest@^4.0.8",
+    "@testing-library/react": "https://aistudiocdn.com/@testing-library/react@^16.3.0",
+    "buffer": "https://aistudiocdn.com/buffer@^6.0.3",
+    "@testing-library/user-event": "https://aistudiocdn.com/@testing-library/user-event@^14.6.1",
+    "@testing-library/dom": "https://aistudiocdn.com/@testing-library/dom@^10.4.0"
+  }
+}
+</script>
+</head>
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div class="meteors">
+        <div class="meteor" style="top: -10%; right: 10%; animation-delay: 0s; animation-duration: 2.5s;"></div>
+        <div class="meteor" style="top: 0%; right: 80%; animation-delay: 0.2s; animation-duration: 3s;"></div>
+        <div class="meteor" style="top: -20%; right: 40%; animation-delay: 0.5s; animation-duration: 2s;"></div>
+        <div class="meteor" style="top: 10%; right: 90%; animation-delay: 1.2s; animation-duration: 4s;"></div>
+        <div class="meteor" style="top: 30%; right: 0%; animation-delay: 1.8s; animation-duration: 2.8s;"></div>
+        <div class="meteor" style="top: -15%; right: 60%; animation-delay: 2.5s; animation-duration: 3.2s;"></div>
+        <div class="meteor" style="top: 20%; right: 30%; animation-delay: 3s; animation-duration: 2.2s;"></div>
+    </div>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,5 @@
+{
+  "name": "CypherVault",
+  "description": "A sleek and secure web application for encrypting and decrypting files directly in your browser. Using the Web Crypto API, it provides strong AES-GCM encryption protected by a user-provided passkey, ensuring your files remain private and secure without ever leaving your machine.",
+  "requestFramePermissions": []
+}

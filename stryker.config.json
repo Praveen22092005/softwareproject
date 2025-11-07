@@ -1,0 +1,23 @@
+{
+  "$schema": "./node_modules/@stryker-mutator/core/schema/stryker-schema.json",
+  "packageManager": "npm",
+  "reporters": [
+    "html",
+    "clear-text",
+    "progress"
+  ],
+  "testRunner": "vitest",
+  "vitest": {
+    "configFile": "vite.config.ts"
+  },
+  "coverageAnalysis": "perTest",
+  "mutate": [
+    "App.tsx",
+    "components/**/*.tsx",
+    "services/**/*.ts",
+    "types.ts",
+    "!**/*.test.{ts,tsx}",
+    "!**/*.integration.test.tsx",
+    "!tests/setup.ts"
+  ]
+}
